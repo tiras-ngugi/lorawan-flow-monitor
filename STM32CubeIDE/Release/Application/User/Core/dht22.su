@@ -1,0 +1,2 @@
+../Application/User/Core/dht22.c:22:13:delay_us	8	static
+../Application/User/Core/dht22.c:51:14:DHT_Read	80	static

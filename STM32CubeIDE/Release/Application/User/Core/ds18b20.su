@@ -1,0 +1,6 @@
+../Application/User/Core/ds18b20.c:14:13:ow_delay_us	8	static
+../Application/User/Core/ds18b20.c:23:13:ow_line_low	40	static
+../Application/User/Core/ds18b20.c:34:13:ow_line_release	40	static
+../Application/User/Core/ds18b20.c:104:13:ow_write_byte	24	static
+../Application/User/Core/ds18b20.c:51:12:ow_reset	16	static
+../Application/User/Core/ds18b20.c:130:18:DS18B20_ReadTemperature	56	static

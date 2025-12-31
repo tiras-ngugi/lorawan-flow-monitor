@@ -1,0 +1,8 @@
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Projects/NUCLEO-WL55JC/Applications/LoRaWAN/LoRaWAN_End_Node/LoRaWAN/Target/radio_board_if.c:18:9:RBI_Init	1
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Projects/NUCLEO-WL55JC/Applications/LoRaWAN/LoRaWAN_End_Node/LoRaWAN/Target/radio_board_if.c:61:9:RBI_DeInit	1
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Projects/NUCLEO-WL55JC/Applications/LoRaWAN/LoRaWAN_End_Node/LoRaWAN/Target/radio_board_if.c:73:9:RBI_ConfigRFSwitch	4
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Projects/NUCLEO-WL55JC/Applications/LoRaWAN/LoRaWAN_End_Node/LoRaWAN/Target/radio_board_if.c:102:9:RBI_GetTxConfig	1
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Projects/NUCLEO-WL55JC/Applications/LoRaWAN/LoRaWAN_End_Node/LoRaWAN/Target/radio_board_if.c:107:9:RBI_GetWakeUpTime	1
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Projects/NUCLEO-WL55JC/Applications/LoRaWAN/LoRaWAN_End_Node/LoRaWAN/Target/radio_board_if.c:112:9:RBI_IsTCXO	1
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Projects/NUCLEO-WL55JC/Applications/LoRaWAN/LoRaWAN_End_Node/LoRaWAN/Target/radio_board_if.c:117:9:RBI_IsDCDC	1
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Projects/NUCLEO-WL55JC/Applications/LoRaWAN/LoRaWAN_End_Node/LoRaWAN/Target/radio_board_if.c:122:9:RBI_GetRFOMaxPowerConfig	1

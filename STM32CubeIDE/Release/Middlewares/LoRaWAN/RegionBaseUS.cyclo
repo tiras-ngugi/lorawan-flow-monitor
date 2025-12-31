@@ -1,0 +1,3 @@
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Middlewares/Third_Party/LoRaWAN/Mac/Region/RegionBaseUS.c:74:17:RegionBaseUSComputeNext125kHzJoinChannel	10
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Middlewares/Third_Party/LoRaWAN/Mac/Region/RegionBaseUS.c:135:6:RegionBaseUSVerifyFrequencyGroup	3
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Middlewares/Third_Party/LoRaWAN/Mac/Region/RegionBaseUS.c:146:10:RegionBaseUSCalcDownlinkFrequency	1

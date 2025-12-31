@@ -1,0 +1,2 @@
+../../../../../../../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_ll_bus.h:449:22:LL_AHB2_GRP1_EnableClock	1
+C:/STM32_Projects/RAK3172_Work/STM32CubeWL_SDK/Projects/NUCLEO-WL55JC/Applications/LoRaWAN/LoRaWAN_End_Node/Core/Src/gpio.c:42:6:MX_GPIO_Init	1
